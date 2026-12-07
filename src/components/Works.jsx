@@ -32,7 +32,7 @@ const projects = [
     tags: ["Data Processing", "Data Visualization", "Web Development"],
     image: "/project/datavista.png",
     imageAlt: "DataVista login, file management and customizable analytics dashboards",
-    live_link: "https://batfin-data-visualization-portal.vercel.app/dashboard",
+    live_link: "https://data-vista-portal.vercel.app/",
   },
   {
     name: "EventHub — Event Discovery & Community Platform",

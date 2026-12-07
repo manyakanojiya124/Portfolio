@@ -26,18 +26,10 @@ import {
 } from "../assets";
 
 export const navLinks = [
-  {
-    id: "about",
-    title: "About",
-  },
-  {
-    id: "work",
-    title: "Experience",
-  },
-  {
-    id: "contact",
-    title: "Contact",
-  },
+  { id: "about", title: "About" },
+  { id: "work", title: "Experience" },
+  { id: "projects", title: "Projects" },
+  { id: "contact", title: "Contact" },
 ];
 
 const services = [
@@ -76,20 +68,22 @@ const technologies = [
 
 const experiences = [
   {
-    title: "AI & Data Project Trainee Intern",
-    company_name: "Cron Systems Pvt. Ltd. — New Delhi, India",
-    icon: starbucks,
-    iconBg: "#383E56",
-    date: "—",
+    title: "Technology Adaptation Intern",
+    company_name: "BatFIN Private Limited",
     points: [
-      "Worked under the mentorship of Mr. Alankrit Mathur, Senior Software Engineer & Team Lead.",
-      "Contributed to AI-driven and data-centric projects to enhance data processing accuracy and workflow efficiency.",
-      "Strengthened understanding of machine learning models, automation workflows, and cloud-based deployment concepts.",
-      "Gained hands-on experience in debugging, performance optimization, and real-world project development.",
-      "Demonstrated adaptability, teamwork, and professional discipline throughout the internship.",
+      "Build customer-facing features and internal tools for a Battery-as-a-Service platform supporting EV battery-finance operations.",
+      "Develop workflows for customer profiles, assets, subscriptions, ledgers, payments, support tickets, inventory and portfolio records.",
+      "Build frontend components, REST APIs and database-backed services using React, TypeScript, Node.js, Express, PostgreSQL and Prisma.",
     ],
   },
-  ];
+  {
+    title: "AI & Data Project Trainee",
+    company_name: "Cron Systems Pvt. Ltd.",
+    points: [
+      "Worked on AI and data project tasks, building practical understanding of machine learning workflows, automation and cloud deployment concepts.",
+    ],
+  },
+];
 
 const testimonials = [
   {

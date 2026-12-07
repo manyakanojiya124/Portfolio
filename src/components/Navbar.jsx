@@ -45,11 +45,11 @@ const Navbar = () => {
           <img src={logo} alt='logo' className='w-9 h-9 object-contain' />
           <p className='text-white text-[18px] font-bold cursor-pointer flex '>
             Manya Kanojia &nbsp;
-            <span className='sm:block hidden'> | Student</span>
+            <span className='sm:block hidden'> | Software Developer</span>
           </p>
         </Link>
 
-        <ul className='list-none hidden sm:flex flex-row gap-10'>
+        <ul className='list-none hidden lg:flex flex-row gap-8'>
           {navLinks.map((nav) => (
             <li
               key={nav.id}
@@ -63,15 +63,13 @@ const Navbar = () => {
           ))}
         </ul>
 
-        <div className='sm:hidden flex flex-1 justify-end items-center'>
-          <img
-            src={toggle ? close : menu}
-            alt='menu'
-            className='w-[28px] h-[28px] object-contain'
-            onClick={() => setToggle(!toggle)}
-          />
+        <div className='lg:hidden flex flex-1 justify-end items-center'>
+          <button type='button' onClick={() => setToggle(!toggle)} aria-label={toggle ? 'Close navigation menu' : 'Open navigation menu'} aria-expanded={toggle} aria-controls='mobile-navigation'>
+            <img src={toggle ? close : menu} alt='' className='w-[28px] h-[28px] object-contain' />
+          </button>
 
           <div
+            id='mobile-navigation'
             className={`${
               !toggle ? "hidden" : "flex"
             } p-6 black-gradient absolute top-20 right-0 mx-4 my-2 min-w-[140px] z-10 rounded-xl`}

@@ -22,8 +22,8 @@ const Hero = () => {
             Hi, I'm <span className='text-[#915EFF]'>Manya</span>
           </h1>
           <p className={`${styles.heroSubText} mt-2 text-white-100`}>
-            Passionate B.Tech student in Artificial Intelligence & Data Science. <br className='sm:block hidden' />
-            Exploring Cloud, DevOps, and AI-driven innovation.
+            Software Developer building full-stack systems <br className='sm:block hidden' />
+            and AI & Data Science solutions.
           </p>
 
           {/* Contact Icons */}
@@ -34,24 +34,27 @@ const Hero = () => {
               rel='noreferrer'
               className='text-white hover:text-[#915EFF] transition-all duration-300 text-2xl'
               title='Email'
+              aria-label='Email Manya'
             >
               <MdEmail />
             </a>
             <a
-              href='https://www.linkedin.com/in/manya-kanojia'
+              href='https://www.linkedin.com/in/manya-kanojia-7a0334290/'
               target='_blank'
               rel='noreferrer'
               className='text-white hover:text-[#915EFF] transition-all duration-300 text-2xl'
               title='LinkedIn'
+              aria-label='LinkedIn profile (opens in a new tab)'
             >
               <FaLinkedin />
             </a>
             <a
-              href='https://github.com/manya0409'
+              href='https://github.com/manyakanojiya124'
               target='_blank'
               rel='noreferrer'
               className='text-white hover:text-[#915EFF] transition-all duration-300 text-2xl'
               title='GitHub'
+              aria-label='GitHub profile (opens in a new tab)'
             >
               <FaGithub />
             </a>
